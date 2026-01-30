@@ -1,0 +1,39 @@
+
+{
+"name": "DeadPool",
+"author": "🅰️🅵1🅲🅸🅾️🅽🅰️🅳🅾️🆂",
+"url": "",
+"image": "https://media.tenor.com/QeO8SEgM4DcAAAAC/uchiha-sharingan.gif",
+"telegram": "Lista_AF1CIONADOS",
+"info": "bY Virgin Mary",
+"stations":
+	[
+        {
+        "name": "DeadPool",
+        "info":"[Español][2016]",
+        "image": "https://i.postimg.cc/yx8Zh7QR/deadpool.png",
+        "url":"https://byseraguci.com/d/kyd8zhdkacmr/deadpool",
+        "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.1 Mobile/15E148 Safari/605.1.15/Clipbox+/2.2.8",
+        "isHost":"true",
+        "online":"true"
+        },
+        {
+        "name": "DeadPool II",
+        "info":"[Español][2018]",
+        "image": "https://i.postimg.cc/8C5pps0x/deadpool2.png",
+        "url":"https://byseraguci.com/d/0g2r7ujyj3ay/deadpool-2",
+        "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.1 Mobile/15E148 Safari/605.1.15/Clipbox+/2.2.8",
+        "isHost":"true",
+        "online":"true"
+        },
+        {
+        "name": "Deadpool & Wolverine",
+        "info":"[Español][2024]",
+        "image": "https://i.postimg.cc/BvfynPr2/Deadpool-y-Wolverine.jpg",
+        "url":"https://byseraguci.com/d/si9rl1ik652r/deadpool-wolverine",
+        "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.1 Mobile/15E148 Safari/605.1.15/Clipbox+/2.2.8",
+        "isHost":"true",
+        "online":"true"
+        }
+    ]
+}
